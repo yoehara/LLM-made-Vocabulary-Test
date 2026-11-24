@@ -1,0 +1,966 @@
+AN LLM-MADE VOCABULARY SIZE TEST FOR ENGLISH
+140 items in 14 levels (the 1st to the 14th 1,000 word families)
+(c) 2026 Yo Ehara. Item set dated 2026-11-24.
+https://github.com/yoehara/LLM-made-Vocabulary-Test
+Licensed under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+This is NOT the Vocabulary Size Test of Nation and Beglar (2007). It
+follows the same design, but all words, sentences and answer choices
+are new. They were written by a large language model. The test has
+not yet been validated. See README.md.
+
+====================================================================
+INSTRUCTIONS
+====================================================================
+
+This is a test of how many English words you know.
+
+Each item gives a word and then a short sentence that uses the word.
+In the sentence, the word is marked with stars, like *this*. Choose
+the answer (a, b, c or d) that is closest in meaning to the marked
+word. Each answer can take the place of the marked word in the
+sentence.
+
+Answer every item. If you are not sure, choose the answer you think
+is most likely. The words become less common as the test goes on, so
+the later items are harder.
+
+Example
+
+0. apple: The *apple* was good.
+   a. round fruit with red, green or yellow skin
+   b. small piece of bread
+   c. sweet thing made from sugar
+   d. hot meal with meat
+
+The answer is a: "The round fruit with red, green or yellow skin was
+good."
+
+====================================================================
+FIRST 1000
+====================================================================
+
+1. smile: She *smiled*.
+   a. walked past without looking at anyone
+   b. made a happy face
+   c. waited for a very long time
+   d. shouted as loudly as she could
+
+2. birth: The *birth* was difficult.
+   a. talk given to a lot of people
+   b. long trip
+   c. time when a baby comes out of its mother
+   d. test at school
+
+3. brother: She has a *brother*.
+   a. person who teaches her how to read and how to write
+   b. man who is married to her and lives in the same house
+   c. boy or man who has the same parents as her
+   d. person she works with
+
+4. arrive: They *arrived* early.
+   a. had dinner
+   b. got to the place
+   c. went to sleep
+   d. left the place
+
+5. door: Open the *door*.
+   a. thing you go through to get into a room
+   b. thing you drink from, such as a cup
+   c. box with a top you can lift to see what is inside it
+   d. letter sent to you
+
+6. cheap: It was *cheap*.
+   a. many years old
+   b. low in price
+   c. the only one of its kind
+   d. not easy to do
+
+7. meet: We *met* them.
+   a. came together with
+   b. did not like
+   c. paid
+   d. telephoned
+
+8. hour: It took *an hour*.
+   a. a lot of hard work
+   b. a lot of money
+   c. sixty minutes
+   d. more than a week
+
+9. forest: We walked through the *forest*.
+   a. large building with many rooms
+   b. place where a lot of food is grown
+   c. town with a lot of shops
+   d. large area covered with trees
+
+10. steal: It was *stolen*.
+   a. bought for a very low price
+   b. broken, with pieces all over the floor
+   c. hidden in a place where no one could find it
+   d. taken by someone who had no right to it
+
+====================================================================
+SECOND 1000
+====================================================================
+
+11. instrument: They play *instruments*.
+   a. parts in films or plays
+   b. things used for making music
+   c. games with a ball on a large field
+   d. games with cards
+
+12. boot: Where are my *boots*?
+   a. heavy shoes that also cover the bottom part of the leg
+   b. thick things worn around the neck to keep warm
+   c. pieces of paper that let you into a place
+   d. small bags for keeping money in
+
+13. foreign: It is *foreign*.
+   a. from another country
+   b. very large
+   c. not allowed
+   d. made by hand
+
+14. shine: It is *shining*.
+   a. getting bigger and bigger
+   b. falling to pieces
+   c. making a loud noise
+   d. giving out light
+
+15. lane: We drove down the *lane*.
+   a. side of a mountain
+   b. road that goes under the ground
+   c. road built over a river
+   d. small road, often in the country
+
+16. poison: They found *poison*.
+   a. something that makes the taste of food much stronger
+   b. a small amount of something that makes you feel better
+   c. something that can kill you if you eat it
+   d. a lot of fat
+
+17. weak: He is *weak*.
+   a. sorry for what he did
+   b. very good at his job
+   c. not able to see
+   d. not strong
+
+18. accident: There were *accidents*.
+   a. fights between two groups
+   b. big parties with music, food and a lot of people from all over the town
+   c. bad things that happened by chance when no one wanted them
+   d. talks between people to decide something
+
+19. pour: It was *poured*.
+   a. made to run out of a bottle
+   b. covered with paper
+   c. cut into a lot of very small pieces
+   d. tied up so that it could not be opened
+
+20. brain: The doctor looked at the *brain*.
+   a. bone in the top of the leg
+   b. part inside the head that thinks
+   c. inside part of the hand
+   d. part of the face just below the mouth
+
+====================================================================
+THIRD 1000
+====================================================================
+
+21. praise: They *praised* him.
+   a. shouted very angrily at
+   b. did not notice or look at
+   c. ran away as fast as they could from
+   d. said good things about
+
+22. expand: It *expanded*.
+   a. could not be seen any more
+   b. started to smell bad
+   c. broke into small pieces
+   d. got bigger
+
+23. remote: It is *remote*.
+   a. far away from other places
+   b. very old-fashioned
+   c. known to everyone
+   d. made of metal
+
+24. cattle: We saw the *cattle*.
+   a. big grey animals with very long noses
+   b. large birds kept for their eggs
+   c. animals with long ears that live in holes in the ground
+   d. cows kept on a farm
+
+25. interfere: Don't *interfere*.
+   a. talk about how good you are
+   b. wait because you are not at all sure what you should do next
+   c. try to take part in something that is not your business
+   d. talk too loudly, even when you are angry
+
+26. jail: He is in *jail*.
+   a. a place where soldiers live and train when there is no war
+   b. a place where people are kept locked up by the police or the courts
+   c. a very big church
+   d. a school for very young children
+
+27. stain: It has a *stain*.
+   a. dirty mark that is hard to remove
+   b. small picture or design in one corner
+   c. deep line cut into its surface
+   d. written sign or number
+
+28. jury: The *jury* has decided.
+   a. group of people who make the laws of a country and are chosen by the people
+   b. group of people in a court who decide whether someone did the crime
+   c. person who leads a team
+   d. group of people who run a company
+
+29. urgent: It is *urgent*.
+   a. so important that it must be dealt with at once
+   b. done without any planning, at the very last minute
+   c. kept secret from everyone except a few close friends
+   d. not real
+
+30. translate: It was *translated*.
+   a. read out loud to the whole class by the teacher
+   b. learned by heart
+   c. changed from one language into another
+   d. made shorter
+
+====================================================================
+FOURTH 1000
+====================================================================
+
+31. hurricane: There was a *hurricane*.
+   a. long period without rain
+   b. big wave that came over the land
+   c. storm with very strong winds
+   d. sudden strong shaking of the ground
+
+32. waiter: He is a *waiter*.
+   a. person who brings food to your table in a restaurant
+   b. person who sells meat
+   c. person who cuts hair
+   d. person who looks after a building
+
+33. casualty: There were many *casualties*.
+   a. people watching an event
+   b. people who have left their own country to live somewhere else
+   c. people hurt or killed in a crash or a war
+   d. mistakes
+
+34. flour: We need some *flour*.
+   a. thick yellow fat made from milk
+   b. small white seeds cooked in water
+   c. powder made from grain for making bread
+   d. sweet food made by bees
+
+35. fossil: They found a *fossil*.
+   a. box of gold that had been hidden under the floor of the old house
+   b. shape left in rock by a living thing millions of years ago
+   c. stone with writing on it
+   d. very old coin
+
+36. kneel: She *knelt*.
+   a. bent the top half of her body forward
+   b. moved back a little
+   c. fell asleep for a short time
+   d. got down with the lower part of her legs flat on the floor
+
+37. imitate: He *imitated* her.
+   a. copied
+   b. looked after
+   c. waited for
+   d. tricked
+
+38. peculiar: That is *peculiar*.
+   a. against the law
+   b. very expensive
+   c. exactly right
+   d. strange
+
+39. swift: It was *swift*.
+   a. very wet
+   b. fast
+   c. sweet
+   d. careful
+
+40. forehead: There was a mark on the *forehead*.
+   a. part of the face above the eyes
+   b. end of the finger
+   c. back of the neck, just under the hair
+   d. part of the arm where it bends in the middle
+
+====================================================================
+FIFTH 1000
+====================================================================
+
+41. sour: It tastes *sour*.
+   a. like something that has been burned
+   b. very sweet, like sugar
+   c. as if it has a lot of salt in it
+   d. sharp, like a lemon
+
+42. ignite: It *ignited*.
+   a. sank
+   b. melted
+   c. started to burn
+   d. turned to ice
+
+43. altitude: The *altitude* made her feel ill.
+   a. speed at which they were driving
+   b. height above sea level
+   c. amount of noise in the room
+   d. price they had to pay for the meal
+
+44. messenger: The *messenger* has come.
+   a. person who carries news from one person to another
+   b. person who watches the way in and keeps people out day and night
+   c. person who fixes broken clocks and watches
+   d. person who sells things from house to house
+
+45. moan: He *moaned*.
+   a. made a low sound of pain
+   b. coughed loudly several times
+   c. laughed quietly to himself
+   d. fell over and hurt his arm
+
+46. ponder: She *pondered*.
+   a. spoke again
+   b. said nothing and looked at the floor
+   c. changed her mind at the last minute
+   d. thought carefully for a long time
+
+47. shepherd: He is a *shepherd*.
+   a. person who digs for coal under the ground
+   b. person who makes things from wood
+   c. person who catches fish
+   d. person who looks after sheep
+
+48. compliment: She gave him a *compliment*.
+   a. small present in a box
+   b. kind remark about how good he was
+   c. quick look from the other side of the room
+   d. hard push that made him fall
+
+49. twitch: His eye *twitched*.
+   a. filled with tears
+   b. hurt
+   c. made a small sudden movement
+   d. closed slowly
+
+50. lightning: We saw *lightning*.
+   a. a line of many colours across the sky after the rain
+   b. a star with a tail
+   c. a bright flash in the sky during a storm
+   d. a big fire
+
+====================================================================
+SIXTH 1000
+====================================================================
+
+51. squint: He *squinted*.
+   a. shook with cold
+   b. looked with his eyes partly closed
+   c. laughed in a silly way at his own joke
+   d. went red in the face
+
+52. perimeter: They walked around the *perimeter*.
+   a. field where planes land and take off
+   b. group of small houses in the country
+   c. outside edge of an area
+   d. highest point
+
+53. wade: We *waded*.
+   a. went across in a small boat
+   b. moved on our hands and knees
+   c. walked through water
+   d. ran as fast as we could
+
+54. etch: The glass was *etched*.
+   a. broken into pieces
+   b. marked with lines cut into its surface
+   c. painted gold
+   d. covered with a thin piece of white cloth
+
+55. submerge: It was *submerged*.
+   a. pulled apart
+   b. left out
+   c. completely under water
+   d. covered with sand
+
+56. falcon: We saw a *falcon*.
+   a. large fish with rows of sharp teeth
+   b. small animal with a long tail that climbs trees to find food
+   c. wild animal like a dog
+   d. bird that hunts small animals
+
+57. glossy: It is *glossy*.
+   a. thin and easily broken
+   b. smooth and bright as if polished
+   c. very soft
+   d. rough and dirty from many years of use
+
+58. wither: The plants *withered*.
+   a. grew very fast
+   b. were eaten by insects
+   c. produced flowers
+   d. lost their strength as they dried
+
+59. bandage: She needs a *bandage*.
+   a. long strip of cloth tied around a wound
+   b. stick to help her walk while her leg gets better
+   c. chair with wheels for people who cannot walk
+   d. pill for pain
+
+60. nap: He is having a *nap*.
+   a. short sleep
+   b. quick wash in cold water
+   c. hot milky drink
+   d. fight with a friend
+
+====================================================================
+SEVENTH 1000
+====================================================================
+
+61. trespass: They were *trespassing*.
+   a. telling lies to get money
+   b. going onto someone's land without permission
+   c. driving too fast
+   d. hunting animals against the law
+
+62. stately: It was *stately*.
+   a. noisy and busy from early morning to late at night
+   b. extremely small
+   c. old, dirty and slowly falling to pieces
+   d. grand and impressive, in a formal way
+
+63. harp: She played the *harp*.
+   a. thing for making music that you hit with sticks
+   b. thing for making music that you shake
+   c. thing for making music that has black and white keys
+   d. large thing for making music with strings that you pull with your fingers
+
+64. ingenious: It is *ingenious*.
+   a. not yet completely finished
+   b. done in a great hurry
+   c. clever in a new way
+   d. extremely ugly to look at
+
+65. murky: The water was *murky*.
+   a. full of salt and sand
+   b. moving very fast after the heavy rain of the night before
+   c. so dark and dirty that you could not see into it
+   d. so cold that it was already starting to turn to ice
+
+66. tingle: My fingers *tingled*.
+   a. got bigger and painful
+   b. felt as if small needles were touching them
+   c. could not feel anything
+   d. were shaking so much I could not write
+
+67. fugitive: He is a *fugitive*.
+   a. person who has lost all his money
+   b. person who lives alone far from other people
+   c. person with no job
+   d. person running away from the police
+
+68. slime: It was covered in *slime*.
+   a. thick, wet, unpleasant stuff that sticks
+   b. fine grey powder left behind after a fire
+   c. a thin white layer of frozen water, like snow
+   d. small pieces of broken glass
+
+69. hoard: They were *hoarded*.
+   a. stored up in large amounts
+   b. given away to anyone who asked for them
+   c. sold one by one to people in the street
+   d. thrown out with the rest of the rubbish
+
+70. nibble: It was *nibbled*.
+   a. put in a pocket
+   b. eaten with small bites
+   c. rubbed on a cloth
+   d. thrown on the kitchen floor
+
+====================================================================
+EIGHTH 1000
+====================================================================
+
+71. rant: He *ranted*.
+   a. asked for the same thing again and again all day
+   b. talked loudly and angrily for a long time
+   c. walked up and down the room for a long time
+   d. laughed until he cried
+
+72. unruly: The class was *unruly*.
+   a. badly behaved and hard to control
+   b. very quiet, as if everyone was asleep
+   c. ahead of the others
+   d. too full of students
+
+73. elapse: Three days *elapsed*.
+   a. were needed
+   b. were left
+   c. went by
+   d. were wasted
+
+74. wheeze: He was *wheezing*.
+   a. speaking in a very low voice so that no one could hear
+   b. walking with difficulty
+   c. breathing with a noisy whistling sound
+   d. shaking all over, as if from cold
+
+75. succinct: It was *succinct*.
+   a. said clearly in a few words
+   b. very long and boring from beginning to end
+   c. easy to remember but hard to explain
+   d. completely wrong
+
+76. goblin: There was a *goblin* in the story.
+   a. very large person
+   b. beautiful woman with a fish's tail
+   c. person who can do magic
+   d. small ugly creature
+
+77. lenient: The teacher was *lenient*.
+   a. very good at explaining
+   b. not strict when giving punishment
+   c. away because of illness
+   d. not well prepared
+
+78. incessant: The noise was *incessant*.
+   a. so loud it hurt
+   b. high and thin
+   c. never-ending
+   d. coming from far away
+
+79. casket: They carried the *casket*.
+   a. large bag made of cloth
+   b. box in which a dead body is buried
+   c. large basket of food
+   d. flat frame for carrying a sick person
+
+80. malice: There was no *malice* in it.
+   a. hidden meaning
+   b. sense
+   c. attempt to be funny
+   d. wish to hurt someone
+
+====================================================================
+NINTH 1000
+====================================================================
+
+81. omen: They were *omens*.
+   a. tricks to make people believe something that was not true
+   b. gifts given to thank someone for their help or kindness
+   c. small mistakes
+   d. signs of things that would happen in the future
+
+82. reprisal: They feared *reprisals*.
+   a. sudden drops in price
+   b. long periods without enough food for everyone in the town
+   c. attacks made to pay someone back for something they did
+   d. questions from the newspapers
+
+83. brandish: It was *brandished*.
+   a. rubbed until it was bright
+   b. hidden under a coat
+   c. waved about in a threatening way
+   d. thrown into the river
+
+84. sickle: He used a *sickle*.
+   a. tool with a curved blade for cutting grass
+   b. tool with a heavy metal head for hitting things into wood
+   c. tool with teeth for cutting wood
+   d. tool with a long handle for digging
+
+85. stoke: The fire was *stoked*.
+   a. given more fuel so that it burned more strongly
+   b. put out with several buckets of water from the river
+   c. left to burn out on its own during the long night
+   d. lit with a match
+
+86. scrawl: It was *scrawled*.
+   a. cut deeply into a block of stone
+   b. stuck on with glue and left to dry
+   c. painted in bright colours with a wide brush
+   d. written quickly and untidily
+
+87. enigma: They are *enigmas*.
+   a. people who are good at everything
+   b. people who are a mystery to everyone else
+   c. people who are admired by many others for their work
+   d. people who talk too much, often loudly
+
+88. brooch: She wore a *brooch*.
+   a. thin band for the wrist
+   b. loose coat without sleeves
+   c. piece of jewellery pinned to clothes
+   d. ring for the ear
+
+89. snub: She *snubbed* him.
+   a. pushed gently past
+   b. walked slowly behind
+   c. told everyone about
+   d. coldly ignored
+
+90. innocuous: It is *innocuous*.
+   a. not allowed under the rules of the competition
+   b. not likely to do any harm
+   c. not finished
+   d. not able to be seen without a special glass
+
+====================================================================
+TENTH 1000
+====================================================================
+
+91. ponderous: His speech was *ponderous*.
+   a. slow, heavy and dull
+   b. short, sharp and to the point
+   c. full of jokes and funny stories
+   d. said in a very quiet voice
+
+92. swoon: She *swooned*.
+   a. screamed
+   b. started to cry loudly
+   c. turned away in anger
+   d. fainted from strong feeling
+
+93. tuxedo: He wore a *tuxedo*.
+   a. cloth tied around the waist
+   b. hat with a wide edge
+   c. man's formal suit for evening parties
+   d. long loose piece of clothing for sleeping in
+
+94. valour: They showed great *valour*.
+   a. kindness to the poor
+   b. respect for the dead
+   c. bravery in battle
+   d. skill in the use of words
+
+95. rampart: They stood on the *rampart*.
+   a. wooden bridge over a stream at the edge of the village
+   b. wall built to defend a castle
+   c. raised floor at the front of the large hall
+   d. flat roof
+
+96. macabre: It was *macabre*.
+   a. extremely beautiful
+   b. not real
+   c. funny in a silly way
+   d. horrible in a way that makes you think of death
+
+97. hedgehog: We found a *hedgehog*.
+   a. tiny animal with wings that flies at night
+   b. small animal that builds walls in rivers
+   c. small animal covered in sharp needles
+   d. large bird with big eyes that comes out only at night to hunt
+
+98. heckle: They *heckled* him.
+   a. shouted rude remarks at
+   b. ran after
+   c. stood up for
+   d. clapped and cheered loudly for
+
+99. heirloom: They are *heirlooms*.
+   a. prizes won in competitions
+   b. valuable things passed down in a family from parents to children
+   c. copies of valuable things that are worth little
+   d. things found by chance
+
+100. digress: She *digressed*.
+   a. moved away from the main subject
+   b. spoke more quietly
+   c. said the same thing again in different words
+   d. said she was sorry for what she had said earlier that day
+
+====================================================================
+ELEVENTH 1000
+====================================================================
+
+101. euphoric: They were *euphoric*.
+   a. completely confused
+   b. ashamed and sorry
+   c. very tired
+   d. extremely happy and excited
+
+102. ignominy: He suffered great *ignominy*.
+   a. hunger during the long winter months
+   b. physical pain in his back and legs
+   c. boredom during the long sea journey
+   d. public shame and loss of respect
+
+103. eulogy: She gave the *eulogy*.
+   a. short funny speech
+   b. speech in honour of a person who has just died
+   c. speech that welcomes all the people who have come to a conference
+   d. reading from a holy book at the start of the service
+
+104. cadaver: They examined the *cadaver*.
+   a. piece of rock from space
+   b. bones of an animal
+   c. small amount of blood
+   d. dead human body
+
+105. disown: His family *disowned* him.
+   a. said they were no longer related to
+   b. left a lot of money and a large house to
+   c. were very proud of
+   d. lied to
+
+106. tepid: The water was *tepid*.
+   a. full of bubbles
+   b. only slightly warm
+   c. rough with waves
+   d. not safe to drink
+
+107. machete: He carried a *machete*.
+   a. small gun that fits easily in a pocket
+   b. bag of tools
+   c. large heavy knife with a broad blade
+   d. long thin spear used for catching fish
+
+108. quandary: She was in a *quandary*.
+   a. very high position in her job
+   b. situation where it is hard to decide what to do
+   c. bad temper, shouting at everyone
+   d. place she did not know and had never been to before
+
+109. fizzle: The plan *fizzled*.
+   a. spread quickly to other places in the country
+   b. was carried out exactly as it was written
+   c. slowly lost strength and then stopped
+   d. became popular and widely known
+
+110. squalid: The room was *squalid*.
+   a. very dirty and unpleasant
+   b. too hot and airless
+   c. completely empty
+   d. full of light
+
+====================================================================
+TWELFTH 1000
+====================================================================
+
+111. clemency: They asked for *clemency*.
+   a. more time to pay back the money they owed
+   b. kindness instead of hard punishment
+   c. a public apology
+   d. a fair hearing before a judge in a court of law
+
+112. garble: The message was *garbled*.
+   a. written in a code that only a few people knew
+   b. cut short
+   c. sent to the wrong person
+   d. mixed up so that it could not be understood
+
+113. snicker: The boys *snickered*.
+   a. laughed quietly in an unkind way
+   b. pushed each other away
+   c. whistled loudly
+   d. ran away
+
+114. shirk: He *shirked*.
+   a. did the work again
+   b. finished the work quickly and went home early
+   c. avoided the work he should have done
+   d. did the work badly because he was in a hurry
+
+115. deface: It was *defaced*.
+   a. spoiled in how it looked, for example by writing on it
+   b. sold to a rich collector
+   c. cleaned carefully with soap and warm water by a team of experts
+   d. taken down, folded and put away
+
+116. pariah: He became a *pariah*.
+   a. person whom everyone avoids
+   b. person who gives money to help the poor
+   c. very rich person with a lot of power
+   d. person who lives in another country
+
+117. sleuth: She is a *sleuth*.
+   a. person who tells people their future
+   b. person who solves crimes
+   c. person who writes for a newspaper
+   d. person who keeps the money for a club
+
+118. nebulous: The idea was *nebulous*.
+   a. taken from someone else
+   b. too hard to carry out
+   c. old and no longer useful
+   d. vague and not clearly formed
+
+119. hubbub: There was a *hubbub*.
+   a. long silence while everyone waited for the news
+   b. loud confused noise of many voices
+   c. small fire in the kitchen of the hotel
+   d. sudden shortage of food in the shops
+
+120. curdle: The milk *curdled*.
+   a. boiled over onto the top of the cooker
+   b. was spilled and wasted
+   c. separated into thick lumps and liquid
+   d. froze
+
+====================================================================
+THIRTEENTH 1000
+====================================================================
+
+121. menagerie: He kept a *menagerie*.
+   a. collection of wild animals
+   b. shop selling pets
+   c. collection of old coins and stamps
+   d. written record of the events of each day
+
+122. frisky: The dog was *frisky*.
+   a. very thin
+   b. full of playful energy
+   c. covered in mud
+   d. ready to bite
+
+123. siesta: They took a *siesta*.
+   a. trip by boat
+   b. short holiday by the sea
+   c. walk after dinner along the bank of the river
+   d. short sleep in the early afternoon
+
+124. temerity: It showed *temerity*.
+   a. rude confidence
+   b. great care for others
+   c. very good manners
+   d. good sense in money matters
+
+125. churlish: He was *churlish*.
+   a. wise far beyond his years
+   b. cowardly
+   c. rude and bad-tempered
+   d. lazy and dishonest
+
+126. miscreant: The *miscreants* were caught.
+   a. people who had lost their way in the dark
+   b. wild animals
+   c. people who had escaped from the island
+   d. people who had done something wrong
+
+127. gratuity: She left a *gratuity*.
+   a. note saying thank you for the kind help she had received that day
+   b. card with her name and address
+   c. thing to keep off the rain
+   d. small sum of extra money to thank someone for their service
+
+128. bedraggled: They looked *bedraggled*.
+   a. proud and happy
+   b. wet, dirty and untidy
+   c. pale, as if afraid
+   d. tired of waiting
+
+129. tryst: They had a *tryst*.
+   a. contest of strength between two strong men
+   b. loud argument
+   c. secret appointment between two lovers
+   d. long and dangerous journey across the sea
+
+130. overdraw: Her account was *overdrawn*.
+   a. below zero
+   b. moved to another bank
+   c. checked to see how much was in it
+   d. closed because she had not used it for more than two years
+
+====================================================================
+FOURTEENTH 1000
+====================================================================
+
+131. unctuous: He was *unctuous*.
+   a. silent and in a bad temper all evening
+   b. friendly and polite in a false way
+   c. unable to make up his mind about anything
+   d. too sure of himself
+
+132. ersatz: It is *ersatz*.
+   a. made by machine
+   b. used instead of the real thing, but not as good
+   c. no longer used
+   d. found only in one small part of the world, and nowhere else
+
+133. noncommittal: Her answer was *noncommittal*.
+   a. rude and short
+   b. completely wrong, as everyone in the room could see
+   c. meant to avoid giving a clear opinion
+   d. surprisingly honest about her own past mistakes and fears
+
+134. rend: The flag was *rent*.
+   a. washed and dried in the sun
+   b. folded up and put away
+   c. raised to the top of the pole
+   d. torn with great force
+
+135. tarantula: She saw a *tarantula*.
+   a. small animal with a hard shell on its back
+   b. large hairy spider
+   c. large flying insect that stings
+   d. snake that makes a noise with its tail
+
+136. undertow: There was a strong *undertow*.
+   a. current below the surface pulling away from the shore
+   b. bad smell, like old fish
+   c. taste of salt in the air
+   d. wind from the north
+
+137. decamp: They *decamped*.
+   a. set up tents
+   b. got lost
+   c. gave themselves up
+   d. left suddenly without telling anyone
+
+138. paroxysm: He had a *paroxysm* of coughing.
+   a. sudden violent attack
+   b. short quiet period
+   c. long slow period
+   d. whole night
+
+139. cravat: He wore a *cravat*.
+   a. wide leather belt
+   b. soft hat with a flat top that covers the ears
+   c. wide band of cloth tied at the neck
+   d. short jacket that has no sleeves and no buttons
+
+140. reprove: She *reproved* him.
+   a. found fault with
+   b. gave some money to
+   c. walked quickly away from
+   d. gave a quick kiss to
+
+====================================================================
+END OF THE TEST
+====================================================================
+
+For the person giving the test: remove everything below this line
+before you give the test to learners. Keep the author and licence
+lines at the top of the file.
+
+====================================================================
+ANSWER KEY
+====================================================================
+
+First 1000         1 b   2 c   3 c   4 b   5 a   6 b   7 a   8 c   9 d  10 d
+Second 1000       11 b  12 a  13 a  14 d  15 d  16 c  17 d  18 c  19 a  20 b
+Third 1000        21 d  22 d  23 a  24 d  25 c  26 b  27 a  28 b  29 a  30 c
+Fourth 1000       31 c  32 a  33 c  34 c  35 b  36 d  37 a  38 d  39 b  40 a
+Fifth 1000        41 d  42 c  43 b  44 a  45 a  46 d  47 d  48 b  49 c  50 c
+Sixth 1000        51 b  52 c  53 c  54 b  55 c  56 d  57 b  58 d  59 a  60 a
+Seventh 1000      61 b  62 d  63 d  64 c  65 c  66 b  67 d  68 a  69 a  70 b
+Eighth 1000       71 b  72 a  73 c  74 c  75 a  76 d  77 b  78 c  79 b  80 d
+Ninth 1000        81 d  82 c  83 c  84 a  85 a  86 d  87 b  88 c  89 d  90 b
+Tenth 1000        91 a  92 d  93 c  94 c  95 b  96 d  97 c  98 a  99 b 100 a
+Eleventh 1000    101 d 102 d 103 b 104 d 105 a 106 b 107 c 108 b 109 c 110 a
+Twelfth 1000     111 b 112 d 113 a 114 c 115 a 116 a 117 b 118 d 119 b 120 c
+Thirteenth 1000  121 a 122 b 123 d 124 a 125 c 126 d 127 d 128 b 129 c 130 a
+Fourteenth 1000  131 b 132 b 133 c 134 d 135 b 136 a 137 d 138 a 139 c 140 a
+
+Scoring: one point for each correct answer (maximum 140). The score
+multiplied by 100 is a provisional estimate of the number of word
+families known (maximum 14,000). This conversion has not been
+validated for this test; see README.md.
