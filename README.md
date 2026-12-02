@@ -8,7 +8,7 @@ This is a 140-item multiple-choice test of written receptive vocabulary size.
 It follows the design of Nation and Beglar's (2007) Vocabulary Size Test (VST), but every target word, sentence and answer option was newly written.
 The test is licensed under CC BY-SA 4.0: you may copy, share and adapt it, including commercially, as long as you give credit and release adapted versions under the same licence.
 
-> **Status: not yet validated.**
+> **Status: not yet checked by native speakers.**
 > The items have not been reviewed by human native-speaker item writers or trialled with learners, and the conversion from score to vocabulary size is provisional.
 > Treat scores as rough estimates.
 > This is not the VST, and it is not affiliated with or endorsed by the VST's authors.
